@@ -1,0 +1,5 @@
+data/
+*.csv
+*.xlsx
+*.joblib
+.ipynb_checkpoints/
